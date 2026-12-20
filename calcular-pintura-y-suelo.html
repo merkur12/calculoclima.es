@@ -131,6 +131,7 @@
         </div>
         <div class="guide-table" id="paint-aux" role="region" aria-label="Auxiliares de pintura" tabindex="0" hidden><table>
     <caption>Auxiliares de pintura</caption><thead><tr><th scope="col">Material</th><th scope="col">Cantidad necesaria</th><th scope="col">Compra</th><th scope="col">Precio por envase o unidad</th><th scope="col">Coste</th></tr></thead><tbody id="paint-aux-rows"></tbody></table></div>
+        <section id="paint-shopping" hidden></section>
         <p class="muted">Precios de referencia consultados el 15 de noviembre de 2026 en Leroy Merlin España. Pueden variar según el vendedor, la tienda y las ofertas.</p>
         <details>
           <summary>Cómo estimamos los auxiliares y de dónde salen los precios</summary>
@@ -204,6 +205,7 @@
         </div>
         <div class="guide-table" id="floor-aux" role="region" aria-label="Auxiliares por tipo de suelo" tabindex="0" hidden><table>
     <caption>Auxiliares por tipo de suelo</caption><thead><tr><th scope="col">Sistema y material</th><th scope="col">Cantidad necesaria</th><th scope="col">Compra</th><th scope="col">Precio por envase o unidad</th><th scope="col">Coste</th></tr></thead><tbody id="floor-aux-rows"></tbody></table></div>
+        <section id="floor-shopping" hidden></section>
         <p class="muted">El presupuesto incluye cajas completas y auxiliares. Mano de obra, nivelación, retirada y transporte quedan fuera. Los útiles y remates indicados se presupuestan como una compra inicial. El cálculo supone un paso de puerta de 0,80 m y un perfil; la barrera de vapor separada y el alquiler de cortadora se valoran según la instalación.</p>
         <div class="callout">
           <strong>Ejemplo resuelto · 20 m² de suelo</strong>
@@ -302,6 +304,7 @@
   </div>
 </main>
 <footer class="site-footer"><div class="wrap">© Calculoclima.es · Guías de climatización y cálculo orientativo · <a href="/">Volver al inicio</a></div><nav class="cc-guide-legal" aria-label="Información del sitio"><a href="/quienes-somos.html" target="_blank" rel="noopener" aria-label="Quiénes somos (se abre en otra pestaña)">Quiénes somos</a><a href="/contacto.html" target="_blank" rel="noopener" aria-label="Contacto (se abre en otra pestaña)">Contacto</a><a href="/privacidad-cookies.html" target="_blank" rel="noopener" aria-label="Política de privacidad y cookies (se abre en otra pestaña)">Política de privacidad y cookies</a><a href="/aviso-legal.html" target="_blank" rel="noopener" aria-label="Aviso legal y exención de responsabilidad (se abre en otra pestaña)">Aviso legal y exención de responsabilidad</a><a href="/condiciones-uso.html" target="_blank" rel="noopener" aria-label="Condiciones de uso (se abre en otra pestaña)">Condiciones de uso</a></nav></footer>
+<script src="/compras-calculoclima.js"></script>
 <script>
 (() => {
     'use strict';
@@ -487,6 +490,7 @@
         ] : [];
         return {
             summary: `${n(wallPaintArea)} m² con pintura de paredes · ${n(required / 100)} kg (aprox. ${n(wallLitres)} L) con margen · Compra más barata: ${best.label}${ceilingNote} · Auxiliares: ${euros(extras)} · Total: ${euros(best.cents + ceilingCost + extras)}. Huecos descontados: ${n(openings)} m².${geometryNote}`,
+            shopping: window.CCShopping?.paintGroups(best,ceiling,auxiliaries.find(item=>item.name.toLowerCase().includes("imprimación"))),
             auxiliaries: itemRows(auxiliaries),
             ceilingRows,
             rows: options.map(({ label, quantity, cents }, i) => [
@@ -542,6 +546,7 @@
         const geometryNote = irregular ? ` · Ajuste de superficie por planta irregular: +${n(irregularFloorAllowance * 100)} %` : '';
         return {
             summary: `${n(area)} m² útiles${geometryNote} · Necesitas ${n(need)} m² con recortes · Menor coste: ${lowest.join(' y ')} por ${euros(best.total)}.`,
+            shopping: window.CCShopping?.floorGroups(budgets),
             auxiliaries: budgets.flatMap(option => itemRows(option.items, option.name)),
             rows: budgets.map(({ name, size, count, unitCents, supplies, extras, total }) => [
                 name, n(count), `${n(count * size)} m²`, euros(unitCents), euros(supplies), euros(extras), euros(total), euros(total / area),
@@ -571,6 +576,7 @@
         const auxiliaryRows = document.getElementById(`${tool}-aux-rows`);
         const ceilingResults = tool === 'paint' ? document.getElementById('paint-ceiling') : null;
         const ceilingRows = tool === 'paint' ? document.getElementById('paint-ceiling-rows') : null;
+        const shopping = document.getElementById(tool + '-shopping');
 
         function update() {
             form.querySelectorAll('[aria-invalid]').forEach(field => field.removeAttribute('aria-invalid'));
@@ -583,6 +589,7 @@
                 results.hidden = true;
                 auxiliaryResults.hidden = true;
                 if (ceilingResults) ceilingResults.hidden = true;
+                if (shopping) shopping.hidden = true;
                 return;
             }
             message.removeAttribute('data-error');
@@ -591,6 +598,7 @@
             renderRows(auxiliaryRows, result.auxiliaries);
             auxiliaryResults.hidden = result.auxiliaries.length === 0;
             results.hidden = result.rows.length === 0;
+            if (window.CCShopping && shopping) window.CCShopping.render(shopping,result.shopping||[],tool==='paint'?'Compara los formatos calculados; el rendimiento y la densidad pueden variar según el producto.':'Las cajas corresponden a las referencias y coberturas del cálculo. Comprueba la ficha y recalcula si eliges otro formato.');
             if (ceilingResults) {
                 renderRows(ceilingRows, result.ceilingRows);
                 ceilingResults.hidden = result.ceilingRows.length === 0;
@@ -602,6 +610,7 @@
             event.preventDefault();
             update();
         });
+        form.addEventListener('input', () => { if (shopping) shopping.hidden = true; });
         form.addEventListener('reset', () => setTimeout(update, 0));
         update();
     }

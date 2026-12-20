@@ -51,3 +51,18 @@ body.cc-calculator-page{--cc-ink:#172b41;--cc-muted:#485a72;--cc-blue:#1858aa;--
   :is(html[data-guia-frio],body.guia-embed) #hesapAraclari form .grid:not(.print-grid-duvar,.print-grid-pencere)>label:has(>:is(input,select)):not(.hidden):not([hidden])>:is(input,select){grid-row:2;margin:0;align-self:start}
  }
 }
+
+/* Consistent comparison links under each calculator's results. */
+.cc-shopping[hidden]{display:none!important}
+.cc-shopping{margin:20px 0 4px;padding:16px;border:1px solid #c9dbef;background:#f4f8ff;border-radius:14px;color:#172b41}
+.cc-shopping .cc-shopping-title{font-size:1.15rem;line-height:1.35;color:#172b41;font-weight:750;margin:0 0 8px}
+.cc-shopping .cc-shopping-note,.cc-shopping .cc-shopping-detail,.cc-shopping .cc-shopping-disclosure{font-size:.88rem;line-height:1.5;color:#485a72;margin:0 0 10px}
+.cc-shopping .cc-shopping-group{background:white;border:1px solid #dbe5ef;border-radius:12px;padding:12px;margin:10px 0}
+.cc-shopping .cc-shopping-group-title{font-size:1rem;line-height:1.4;font-weight:700;color:#172b41;margin:0 0 8px}
+.cc-shopping .cc-shopping-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.cc-shopping a.cc-shopping-link{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px;padding:9px 12px;border:1px solid #c7d8eb;background:#fff;color:#1858aa;font-size:.9rem;font-weight:700;line-height:1.35;border-radius:9px;text-decoration:none}
+.cc-shopping .cc-shopping-action{font-size:.77rem;font-weight:500;color:#526681;text-align:right}
+.cc-shopping a.cc-shopping-link:hover{border-color:#1858aa;background:#eaf2ff}
+.cc-shopping a.cc-shopping-link:focus-visible{outline:3px solid #8bbbed;outline-offset:2px}
+.cc-shopping .cc-shopping-disclosure{margin:12px 0 0}
+@media(max-width:500px){.cc-shopping{padding:12px}.cc-shopping .cc-shopping-links{grid-template-columns:minmax(0,1fr)}}
