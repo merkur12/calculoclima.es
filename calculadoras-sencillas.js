@@ -56,12 +56,19 @@ function calculate(){
   const trans=pos(g.wall*uw*(dt+solarWall))+pos(g.win*ug*dt)+pos(g.roof*ur*(dt+solarRoof));
   const radiation=g.win*solar*e.g, extra=v('hose')==='single'?120:0,air=g.vol*e.ach+extra;
   const people=Math.max(1,Math.ceil(g.a/15)),equip=Math.max(100,g.a*5);
-  const sensible=trans+radiation+pos(.34*air*dt)+people*75+equip;
-  const latent=pos(air*dryDensity(c.s,rh,p)*(ratio(c.s,rh,p)-ratio(25,50,p))*2500000/3600)+people*55;
-  const load=(sensible+latent)*1.15,btu=load*3.412142,rec=roundUp(btu,[7000,8000,9000,10000,12000,14000,16000,18000]);
+  const loadAtAirflow=airflow=>{
+   const sensible=trans+radiation+pos(.34*airflow*dt)+people*75+equip;
+   const latent=pos(airflow*dryDensity(c.s,rh,p)*(ratio(c.s,rh,p)-ratio(25,50,p))*2500000/3600)+people*55;
+   return {sensible,latent,load:(sensible+latent)*1.15};
+  };
+  const {sensible,latent,load}=loadAtAirflow(air);
+  // Project sensitivity scenarios for the assumed extra airflow of a single hose.
+  const sensitivity=extra?[60,180].map(flow=>loadAtAirflow(g.vol*e.ach+flow).load/1000):null;
+  const btu=load*3.412142,rec=roundUp(btu,[7000,8000,9000,10000,12000,14000,16000,18000]);
   output('Capacidad frigorífica necesaria',fmt(load/1000,2)+' kW',[
-   ['Capacidad equivalente',fmt(Math.ceil(btu),0)+' BTU/h'],['Frigorías por hora',fmt(Math.ceil(load*.859845),0)+' frigorías/h'],['Equipo comercial orientativo',commercial(rec,'BTU/h','Valorar otra solución')]],
-   'Compara capacidad frigorífica útil declarada en la ficha y configuración del tubo. Si la demanda es elevada, un equipo split puede ser más adecuado. La ganancia solar y el caudal de expulsión real pueden variar considerablemente.',
+   ['Capacidad equivalente',fmt(Math.ceil(btu),0)+' BTU/h'],['Frigorías por hora',fmt(Math.ceil(load*.859845),0)+' frigorías/h'],['Equipo comercial orientativo',commercial(rec,'BTU/h','Valorar otra solución')],
+   ...(sensitivity?[['Sensibilidad a la extracción (60–180 m³/h)',fmt(sensitivity[0],2)+'–'+fmt(sensitivity[1],2)+' kW']]:[])],
+   'Compara capacidad frigorífica útil declarada en la ficha y configuración del tubo. Si la demanda es elevada, un equipo split puede ser más adecuado. La ganancia solar y el caudal de expulsión real pueden variar considerablemente.'+(extra?' La cifra principal usa 120 m³/h de aire adicional. El intervalo muestra escenarios de prueba de 60 y 180 m³/h elegidos para explorar la sensibilidad. Comprueba el caudal del modelo y las condiciones de instalación.':''),
    ['Interior 25 °C / 50 % HR (referencia de confort RITE); exterior de cálculo '+fmt(c.s)+' °C, bulbo húmedo '+fmt(c.wb)+' °C (IDAE), HR exterior derivada '+fmt(rh,0)+' %.',insulationText(c,e),geometryText(g),'Radiación incidente supuesta '+solar+' W/m²; factor solar del hueco '+fmt(e.g,2)+', incrementos en fachada/cubierta '+solarWall+'/'+solarRoof+' °C. '+people+' persona(s), equipos '+fmt(equip,0)+' W.', 'Aire exterior '+fmt(air,0)+' m³/h, de los cuales '+extra+' m³/h por tubo único (supuesto); carga sensible '+fmt(sensible,0)+' W, latente '+fmt(latent,0)+' W; margen 15 %.'],btu,rec);
   break;
  }
