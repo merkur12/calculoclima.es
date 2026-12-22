@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html lang="es">
+<html lang="es" data-calculation-version="20261222.1">
 <head>
 <meta charset="utf-8"/>
 <meta content="no-cache, no-store, must-revalidate" http-equiv="Cache-Control"/>
@@ -277,13 +277,13 @@ if (new URLSearchParams(location.search).get('embed') === 'clima') {
 <section aria-labelledby="guia-titulo" class="max-w-6xl mx-auto w-full px-4 py-6 no-print" id="hesap-rehberi"><div class="bg-white border border-slate-200 rounded-3xl p-6 md:p-10 shadow-sm space-y-8">
 <div><p class="text-xs font-bold text-blue-700 uppercase tracking-wide mb-2">De la carga térmica a la elección del equipo</p><h2 class="text-2xl font-extrabold text-slate-900 mb-4" id="guia-titulo">¿Cuánta potencia necesita tu aire acondicionado?</h2><p class="text-slate-600 leading-relaxed">Dos habitaciones de la misma superficie pueden necesitar equipos distintos. Un ventanal al oeste, una cubierta expuesta al sol o una ocupación elevada cambian las ganancias de calor. Por eso conviene mirar algo más que los metros cuadrados: la orientación, el aislamiento y el uso del espacio ayudan a entender de dónde procede la carga.</p></div>
 <div class="grid md:grid-cols-3 gap-4 text-sm leading-relaxed"><div class="bg-amber-50 border border-amber-200 rounded-2xl p-5"><h3 class="font-bold mb-2">Cálculo rápido</h3><p>Úsalo si conoces la superficie, la anchura de la fachada principal y el tamaño aproximado de las ventanas. La calculadora estima la geometría que falta. Si dispones de las medidas reales, puedes introducirlas en los parámetros opcionales para reducir la incertidumbre.</p></div><div class="bg-blue-50 border border-blue-200 rounded-2xl p-5"><h3 class="font-bold mb-2">Cálculo detallado</h3><p>Permite introducir cada fachada y ventana por separado, con sus orientaciones. También distingue usos, ocupantes, equipos y ventilación. El desglose ayuda a identificar qué elementos pesan más en el resultado. Puedes imprimir o guardar un informe de una página.</p></div><div class="bg-orange-50 border border-orange-200 rounded-2xl p-5"><h3 class="font-bold mb-2">Calefacción y aerotermia</h3><p>Estima la potencia de calefacción a partir de la superficie, la altura, el aislamiento, el clima y la exposición. Añade las pérdidas de suelo o cubierta que correspondan. Es una primera aproximación: no sustituye un cálculo de pérdidas estancia por estancia.</p></div></div>
-<article class="border border-blue-200 rounded-2xl p-5 md:p-6 space-y-4 text-sm leading-relaxed" id="ornek-klima-hesabi"><h2 class="text-xl font-extrabold text-slate-900">Ejemplo: un salón de 30 m² en Valencia</h2><p>Tomamos una vivienda en planta intermedia, con aislamiento medio, altura de 2,80 m y tres ocupantes. La fachada principal mide 6,00 m y mira al sur. Seleccionamos recinto en esquina, pero dejamos sin indicar la orientación de la segunda fachada. El motor calcula la principal con ventanas muy grandes —el 60 % del área bruta— y carpintería de PVC con doble vidrio. No se introducen medidas opcionales ni equipos adicionales.</p><p>La fachada bruta ocupa 6,00 × 2,80 = 16,80 m². El acristalamiento estimado es 10,08 m² y quedan 6,72 m² de muro opaco. La longitud de las particiones interiores se estima suponiendo una planta rectangular.</p><div id="ejemplo-resultados"><div class="overflow-x-auto"><table class="w-full text-left"><caption class="text-left font-bold mb-3">Cargas antes del margen de seguridad</caption><thead><tr class="bg-slate-100"><th class="p-3" scope="col">Componente</th><th class="p-3" scope="col">Carga</th></tr></thead><tbody><tr class="border-b border-slate-100"><th class="p-3 font-normal" scope="row">Fachada opaca</th><td class="p-3">28 W</td></tr><tr class="border-b border-slate-100"><th class="p-3 font-normal" scope="row">Particiones hacia recintos no climatizados</th><td class="p-3">158 W</td></tr><tr class="border-b border-slate-100"><th class="p-3 font-normal" scope="row">Transmisión por el vidrio</th><td class="p-3">165 W</td></tr><tr class="border-b border-slate-100"><th class="p-3 font-normal" scope="row">Ganancia solar por el vidrio</th><td class="p-3">3.014 W</td></tr><tr class="border-b border-slate-100"><th class="p-3 font-normal" scope="row">Iluminación y aparatos</th><td class="p-3">360 W</td></tr><tr class="border-b border-slate-100"><th class="p-3 font-normal" scope="row">Personas: carga sensible</th><td class="p-3">225 W</td></tr><tr class="border-b border-slate-100"><th class="p-3 font-normal" scope="row">Personas: carga latente</th><td class="p-3">165 W</td></tr></tbody></table></div><p class="mt-4 rounded-xl bg-emerald-50 border border-emerald-200 p-4"><strong>Resultado:</strong> 3.950 W sensibles y 165 W latentes. Con el margen del 5 %, la carga es <strong>4,32 kW · 14.742 BTU/H - 3.715 fg/h</strong>. Primera propuesta: <strong>5,28 kW · 18.000 BTU/H - 4.536 fg/h split mural inverter</strong>. Los valores de la tabla se han redondeado.</p></div><p><strong>Cómo interpretar el resultado:</strong> en un recinto con tanto vidrio, la ganancia solar puede tener más peso que la transmisión a través del muro. Sustituir el área estimada por la superficie real del acristalamiento es una de las mejoras más útiles. La recomendación se redondea hacia arriba a una clase de potencia; antes de comprar, hay que comprobar la capacidad útil del modelo elegido a la temperatura exterior prevista.</p><p>En este ejemplo no se añaden cargas de ventilación de la vivienda, ni transmisión por los forjados hacia vecinos climatizados. Es una limitación deliberada del cálculo, no una exención de los requisitos de ventilación del CTE DB HS 3.</p></article>
+<article class="border border-blue-200 rounded-2xl p-5 md:p-6 space-y-4 text-sm leading-relaxed" id="ornek-klima-hesabi"><h2 class="text-xl font-extrabold text-slate-900">Ejemplo: un salón de 30 m² en Valencia</h2><p>Tomamos una vivienda en planta intermedia, con aislamiento medio, altura de 2,80 m y tres ocupantes. La fachada principal mide 6,00 m y mira al sur. Seleccionamos una fachada exterior, orientada al sur. El motor calcula la principal con ventanas muy grandes —el 60 % del área bruta— y carpintería de PVC con doble vidrio. No se introducen medidas opcionales ni equipos adicionales.</p><p>La fachada bruta ocupa 6,00 × 2,80 = 16,80 m². El acristalamiento estimado es 10,08 m² y quedan 6,72 m² de muro opaco. La longitud de las particiones interiores se estima suponiendo una planta rectangular.</p><div id="ejemplo-resultados"><div class="overflow-x-auto"><table class="w-full text-left"><caption class="text-left font-bold mb-3">Cargas antes del margen de seguridad</caption><thead><tr class="bg-slate-100"><th class="p-3" scope="col">Componente</th><th class="p-3" scope="col">Carga</th></tr></thead><tbody><tr class="border-b border-slate-100"><th class="p-3 font-normal" scope="row">Fachada opaca</th><td class="p-3">28 W</td></tr><tr class="border-b border-slate-100"><th class="p-3 font-normal" scope="row">Particiones hacia recintos no climatizados</th><td class="p-3">158 W</td></tr><tr class="border-b border-slate-100"><th class="p-3 font-normal" scope="row">Transmisión por el vidrio</th><td class="p-3">165 W</td></tr><tr class="border-b border-slate-100"><th class="p-3 font-normal" scope="row">Ganancia solar por el vidrio</th><td class="p-3">3.014 W</td></tr><tr class="border-b border-slate-100"><th class="p-3 font-normal" scope="row">Iluminación y aparatos</th><td class="p-3">360 W</td></tr><tr class="border-b border-slate-100"><th class="p-3 font-normal" scope="row">Personas: carga sensible</th><td class="p-3">225 W</td></tr><tr class="border-b border-slate-100"><th class="p-3 font-normal" scope="row">Personas: carga latente</th><td class="p-3">165 W</td></tr></tbody></table></div><p class="mt-4 rounded-xl bg-emerald-50 border border-emerald-200 p-4"><strong>Resultado:</strong> 3.950 W sensibles y 165 W latentes. Con el margen del 5 %, la carga es <strong>4,32 kW · 14.742 BTU/H - 3.715 fg/h</strong>. Primera propuesta: <strong>5,28 kW · 18.000 BTU/H - 4.536 fg/h split mural inverter</strong>. Los valores de la tabla se han redondeado.</p></div><p><strong>Cómo interpretar el resultado:</strong> en un recinto con tanto vidrio, la ganancia solar puede tener más peso que la transmisión a través del muro. Sustituir el área estimada por la superficie real del acristalamiento es una de las mejoras más útiles. La recomendación se redondea hacia arriba a una clase de potencia; antes de comprar, hay que comprobar la capacidad útil del modelo elegido a la temperatura exterior prevista.</p><p>En este ejemplo no se añaden cargas de ventilación de la vivienda, ni transmisión por los forjados hacia vecinos climatizados. Es una limitación deliberada del cálculo, no una exención de los requisitos de ventilación del CTE DB HS 3.</p></article>
 <div class="space-y-4" id="hesap-yontemi"><h2 class="text-2xl font-extrabold text-slate-900">Método de cálculo y alcance</h2><div class="grid md:grid-cols-2 gap-5 text-sm text-slate-700 leading-relaxed">
 <div class="border border-slate-200 rounded-2xl p-5"><h3 class="font-bold mb-2">Clima y condiciones interiores</h3><p>Se incluyen 52 localidades de referencia. Las zonas CTE corresponden al núcleo y altitud representativos; otra localidad de la misma provincia puede pertenecer a una zona distinta. Las temperaturas proceden de la guía IDAE/ATECYR de 2010: verano al percentil 1 %, con temperatura húmeda coincidente, e invierno al 99 %. La oscilación diaria es la de la estación. No son récords históricos ni observaciones de este año.</p><p class="mt-2">Se adoptan 25 °C y 50 % de humedad relativa en refrigeración, y 21 °C en calefacción. La humedad exterior se calcula a partir de las temperaturas seca y húmeda de diseño, corrigiendo la presión con la altitud. Estas condiciones deben revisarse para actividades intensas o necesidades especiales.</p></div>
 <div class="border border-slate-200 rounded-2xl p-5"><h3 class="font-bold mb-2">Muros, ventanas y cubiertas</h3><p>La fachada opaca se calcula como U × área neta × diferencia equivalente. La orientación y la inercia se representan con un modelo reducido sol-aire: día despejado de julio, absorción del muro 0,60 y de la cubierta 0,80; constantes de respuesta de 8 h y 16 h. No son tablas CLTD obligatorias del CTE ni una simulación dinámica del edificio. Sumar máximos de componentes no simultáneos puede dar una estimación conservadora.</p><p class="mt-2">Para aislamiento medio se usan como referencia los límites de fachada y cubierta de HE 1; para aislamiento alto, los valores orientativos del Anejo E. El edificio antiguo se representa con hipótesis de U de 1,60 y 1,80 W/m²K, respectivamente. No se verifica el cumplimiento del edificio. Las U de las ventanas son aproximaciones por tipo de carpintería y vidrio, no valores fijados por el CTE: prevalece la ficha del fabricante.</p></div>
-<div class="border border-slate-200 rounded-2xl p-5"><h3 class="font-bold mb-2">Espacios contiguos y situación de la planta</h3><p>Se consideran climatizados los locales superior e inferior, salvo el forjado sobre espacio abierto. Para una medianera no climatizada se adopta b = 0,70 como hipótesis de balance. En una cámara de cubierta muy ventilada se adopta b = 0,79 o 0,83 para un caso representativo de DA DB-HE/1; la geometría y la ventilación reales pueden exigir otro valor.</p><p class="mt-2">En calefacción se conserva U = 2,40 W/m²K para los suplementos de forjado y techo. En el dúplex, la cubierta se aplica solo al área de la planta superior y el vecino inferior se considera calefactado. En el chalet se añade el suelo de planta baja. La temperatura del terreno se aproxima con la media anual exterior, limitada a 5–18 °C; no es un cálculo según UNE-EN ISO 13370.</p></div>
+<div class="border border-slate-200 rounded-2xl p-5"><h3 class="font-bold mb-2">Espacios contiguos y situación de la planta</h3><p>Se consideran climatizados los locales superior e inferior, salvo el forjado sobre espacio abierto. Para una medianera no climatizada se adopta b = 0,70 como hipótesis de balance. En una cámara de cubierta muy ventilada se adopta b = 0,79 o 0,83 para un caso representativo de DA DB-HE/1; la geometría y la ventilación reales pueden exigir otro valor.</p><p class="mt-2">En calefacción se separan las transmitancias de cubierta, suelo exterior y terreno según aislamiento y zona CTE. El perfil alto usa referencias del Anejo E; el medio, límites de HE1; el antiguo, hipótesis de 1,80 / 1,60 / 1,50 W/m²K, respectivamente. En el dúplex, la cubierta se aplica solo al área de la planta superior y el vecino inferior se considera calefactado. En el chalet se añade el suelo de planta baja. La temperatura del terreno se aproxima con la media anual exterior, limitada a 5–18 °C; no es un cálculo según UNE-EN ISO 13370.</p></div>
 <div class="border border-slate-200 rounded-2xl p-5"><h3 class="font-bold mb-2">Ocupantes, ventilación y recuperación</h3><p>Se separan las cargas sensible y latente de las personas. En oficinas y aulas se toma IDA 2; en comercios, IDA 3. Con actividad próxima a 1,2 met, el método A del RITE usa 12,5 o 8 l/s por persona, respectivamente. La sala de reuniones se trata como IDA 2 por prudencia. Sin ventilación mecánica se incorpora un caudal equivalente para la carga térmica; no acredita la calidad del aire interior.</p><p class="mt-2">Con ventilación mecánica, un caudal exterior conocido sustituye la estimación automática. Si falta, se toma el mayor entre renovaciones por hora y necesidad por ocupación. En gimnasio se aplica una aproximación ajustada a actividad de 5 met; no es un caudal tabulado del método A y debe verificarse por CO₂ o proyecto. El aire recirculado no cuenta como aire exterior.</p><p class="mt-2">La recuperación sensible se estima al 80 %; en el equipo entálpico se añade una transferencia de humedad del 50 %. Son hipótesis que deben sustituirse por prestaciones de verano del equipo. La recuperación reduce la carga del aire exterior, no las ganancias de personas o aparatos. No representa una batería de frío que preacondicione el aire.</p></div></div>
-<p class="text-sm text-slate-600 leading-relaxed">La refrigeración incorpora un margen del 5 %. La calefacción usa bases orientativas de 35, 70 o 100 W/m², normalizadas por el modelo a 21 °C interior, 0 °C exterior y 2,80 m de altura; se corrigen por localidad, altura y exposición. Esas correcciones y suplementos son decisiones de predimensionado, no una tabla del RITE. La selección de aerotermia requiere comprobar potencia a la temperatura exterior y de impulsión del proyecto, emisores, desescarche y ACS.</p></div>
+<p class="text-sm text-slate-600 leading-relaxed">La refrigeración incorpora un margen del 5 %. La calefacción usa bases orientativas de 35, 70 o 100 W/m² para fachadas y aire exterior de una planta intermedia, sin cubierta ni suelo expuestos; estos se añaden una sola vez. Las bases se normalizan a 21 °C interior, 0 °C exterior y 2,80 m de altura; se corrigen por localidad, altura y exposición. Esas correcciones y suplementos son decisiones de predimensionado, no una tabla del RITE. La selección de aerotermia requiere comprobar potencia a la temperatura exterior y de impulsión del proyecto, emisores, desescarche y ACS.</p></div>
 <div class="rounded-2xl bg-slate-50 border border-slate-200 p-5 text-sm leading-relaxed" id="teknik-kaynaklar"><h2 class="text-xl font-extrabold mb-3">Fuentes y criterios de referencia</h2><p>La herramienta utiliza referencias españolas para el clima, la envolvente y la ventilación. Consultar estas fuentes no equivale a aplicar íntegramente todos sus procedimientos.</p><ul class="list-disc pl-5 space-y-2 mt-3"><li><a class="underline text-blue-700" href="https://www.codigotecnico.org/pdf/Documentos/HE/DBHE.pdf" rel="noopener" target="_blank">CTE DB HE</a>: zonas climáticas, referencias de transmitancia y Anejo E.</li><li><a class="underline text-blue-700" href="https://www.codigotecnico.org/pdf/Documentos/HE/DA_DB-HE-1_Calculo_de_parametros_caracteristicos_de_la_envolvente.pdf" rel="noopener" target="_blank">DA DB-HE/1</a>: parámetros de la envolvente y espacios no habitables.</li><li><a class="underline text-blue-700" href="https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820" rel="noopener" target="_blank">RITE, texto consolidado</a>: condiciones de diseño y calidad del aire interior.</li><li><a class="underline text-blue-700" href="https://www.idae.es/publicaciones/guia-tecnica-condiciones-climaticas-exteriores-de-proyecto" rel="noopener" target="_blank">IDAE/ATECYR: condiciones climáticas exteriores de proyecto</a>: estaciones, temperaturas y oscilación diaria.</li><li><a class="underline text-blue-700" href="https://www.vaillant.es/asesoramiento/tecnologias/aerotermia-y-bombas-de-calor/dimensionamiento-de-la-bomba-de-calor-en-kw/" rel="noopener" target="_blank">Vaillant: dimensionamiento orientativo de aerotermia</a>: referencia sectorial para estimaciones por superficie.</li></ul><p class="text-xs text-slate-500 mt-4">Adaptación para España: 28 de octubre de 2026. Herramienta de orientación, sin certificación de cumplimiento CTE/RITE.</p></div>
 <div class="border-t pt-5 text-sm text-slate-600"><h2 class="font-bold mb-2">Antes de elegir un equipo</h2><p>Las propuestas indican clases de capacidad, no garantizan las prestaciones de un modelo concreto. Las búsquedas de equipos no implican disponibilidad, precio ni idoneidad de instalación. En refrigeración se muestran kW, BTU/h y frigorías/h; en calefacción, kW y, en calderas de gas, también kcal/h. No se utiliza kW/h como unidad de potencia.</p></div>
 </div></section>
@@ -318,9 +318,9 @@ if (new URLSearchParams(location.search).get('embed') === 'clima') {
 </div>
 <div>
 <label class="block text-xs font-bold uppercase text-slate-500 mb-2">Superficie útil (m²)</label>
-<input class="w-full bg-slate-50 border border-slate-200 rounded-lg p-3 focus:outline-none focus:border-amber-500 font-bold" id="pratikAlan" max="500.0" min="0.0" step="0.1" type="number" value="0.0"/>
+<input class="w-full bg-slate-50 border border-slate-200 rounded-lg p-3 focus:outline-none focus:border-amber-500 font-bold" id="pratikAlan" max="500" min="0.1" step="0.1" type="number" value="0.0"/>
 </div>
-<div id="guiaAlturaTecho"><label class="block text-xs font-bold uppercase text-slate-500 mb-2" for="pratikYukseklik">Altura del techo (m)</label><input class="w-full bg-slate-50 border border-slate-200 rounded-lg p-3 font-bold" id="pratikYukseklik" min="1" step="0.1" type="number" value="2.8"/></div>
+<div id="guiaAlturaTecho"><label class="block text-xs font-bold uppercase text-slate-500 mb-2" for="pratikYukseklik">Altura del techo (m)</label><input class="w-full bg-slate-50 border border-slate-200 rounded-lg p-3 font-bold" id="pratikYukseklik" min="1" step="0.1" type="number" value="2.8" max="10"/></div>
 <div>
 <label class="block text-xs font-bold uppercase text-slate-500 mb-2">Nivel de aislamiento</label>
 <select class="w-full bg-slate-50 border border-slate-200 rounded-lg p-3 focus:outline-none focus:border-amber-500 font-bold" id="pratikYalitim">
@@ -346,7 +346,7 @@ if (new URLSearchParams(location.search).get('embed') === 'clima') {
 </div>
 <div>
 <label class="block text-xs font-bold uppercase text-slate-500 mb-2">Anchura de la fachada más ancha (m)</label>
-<input class="w-full bg-slate-50 border border-slate-200 rounded-lg p-3 focus:outline-none focus:border-amber-500" id="pratikDuvarOlcusu" min="0.0" step="0.1" type="number" value="0.0"/>
+<input class="w-full bg-slate-50 border border-slate-200 rounded-lg p-3 focus:outline-none focus:border-amber-500" id="pratikDuvarOlcusu" min="0.1" step="0.1" type="number" value="0.0" max="100"/>
 </div>
 <div>
 <label class="block text-xs font-bold uppercase text-amber-600 mb-2">Orientación del acristalamiento principal</label>
@@ -410,20 +410,20 @@ if (new URLSearchParams(location.search).get('embed') === 'clima') {
 <details class="parametre-paneli parametre-amber text-xs text-slate-600" id="pratikParametrePaneli">
 <summary class="font-bold cursor-pointer">Parámetros detallados (opcionales)</summary><p class="mt-2 font-bold">Si conoce estos datos:</p>
 <div class="grid grid-cols-1 md:grid-cols-3 gap-3 mt-3 kh-klima-alanlar" id="guiaParametrosPracticos">
-<label>Superficie total de ventanas y puertas acristaladas (m²)<input class="w-full border rounded p-2" id="pratikCamAlani" min="0.1" onchange="pratikCamAlaniDuzelt()" step="0.1" type="number"/></label>
+<label>Superficie total de ventanas y puertas acristaladas (m²)<input class="w-full border rounded p-2" id="pratikCamAlani" min="0" onchange="pratikCamAlaniDuzelt()" step="0.1" type="number"/></label>
 <label>Anchura de la 2. fachada (m)<input class="w-full border rounded p-2" disabled="" id="pratikIkinciDuvar" min="0.1" onchange="pratikIkinciDuvarDuzelt()" step="0.1" type="number"/></label>
 <label>Orientación de la 2. fachada<select class="w-full border rounded p-2" disabled="" id="pratikIkinciYon"><option selected="" value="Ninguna">Ninguna</option><option value="Oeste">Oeste</option><option value="Este">Este</option><option value="Sur">Sur</option><option value="Norte">Norte</option><option value="Suroeste">Suroeste</option><option value="Sureste">Sureste</option><option value="Noroeste">Noroeste</option><option value="Noreste">Noreste</option></select></label>
 <label>Suma de longitudes de paredes interiores / medianeras (m)<input class="w-full border rounded p-2" id="pratikIcDuvar" min="0" step="0.1" type="number"/></label>
 <label hidden="" id="pratikDolapKutusu">Frigorífico industrial del comercio<select class="w-full border rounded p-2" id="pratikDolap"><option value="ic">Automático: condensador en el recinto</option><option value="yok">Ninguno / condensador exterior</option></select></label>
 </div>
-<p class="mt-3 text-xs text-slate-600">Si seleccionas dos fachadas pero dejas la orientación de la segunda en «Selecciona», solo se calculan la fachada principal y sus ventanas. Elige la orientación de la segunda para incluir su carga. Suma al acristalamiento las partes de vidrio de puertas correderas y balconeras.</p>
+<p class="mt-3 text-xs text-slate-600">Si seleccionas dos fachadas, debes indicar la orientación de la segunda para poder calcular. Elige una sola fachada si no hay otra exterior. Suma al acristalamiento las partes de vidrio de puertas correderas y balconeras.</p>
 <div class="flex justify-end mt-4"><button class="bg-slate-200 hover:bg-slate-300 text-slate-700 font-bold py-2.5 px-4 rounded-xl transition cursor-pointer" onclick="sifirlaPratikParametreler()" type="button">Restablecer estos parámetros</button></div>
 </details>
 <p aria-live="polite" class="text-xs text-slate-600 leading-relaxed" id="pratikYukOzeti"></p>
 <ol class="list-decimal list-inside text-xs text-slate-600 space-y-2 leading-relaxed">
-<li>Con dos fachadas y una segunda orientación seleccionada, la anchura que falta se estima a partir de la superficie, suponiendo una planta rectangular. Si conoces la medida, puedes introducirla. Sin segunda orientación, esa fachada no se añade.</li>
+<li>Con dos fachadas y una segunda orientación seleccionada, la anchura que falta se estima a partir de la superficie, suponiendo una planta rectangular. Si conoces la medida, puedes introducirla. Sin segunda orientación, se solicita completar el dato.</li>
 <li>La superficie de ventanas se estima aplicando el porcentaje seleccionado al área bruta de las fachadas exteriores. Con una fachada se utiliza su área; con dos, el acristalamiento se reparte 2/3 en la orientación principal y 1/3 en la otra, sin superar el área disponible.</li>
-<li>Introducir las dimensiones reales en los parámetros opcionales mejora la precisión de la estimación.</li>
+<li>Introducir las dimensiones reales en los parámetros opcionales mejora la precisión de la estimación. Deja el área de ventanas vacía para estimarla; escribe 0 si no hay vidrio.</li>
 </ol>
 <div class="flex flex-col sm:flex-row gap-3 no-print">
 <button class="flex-1 bg-amber-500 hover:bg-amber-600 text-slate-950 font-extrabold py-4 px-6 rounded-xl shadow-md transition transform active:scale-98 cursor-pointer text-center" onclick="hesaplaPratik()" type="button">
@@ -524,7 +524,7 @@ if (new URLSearchParams(location.search).get('embed') === 'clima') {
 <div class="print-grid-5 grid grid-cols-1 md:grid-cols-5 gap-4 kh-klima-alanlar" id="printParametreSatiri">
 <div class="flex flex-col justify-end" id="divMahalAlaniKutusu">
 <label class="block text-xs font-bold uppercase text-slate-500 mb-2">Superficie útil (m²)</label>
-<input class="w-full bg-slate-50 border border-slate-200 rounded-lg p-3 focus:outline-none focus:border-blue-500 font-bold text-center" id="mahalAlani" oninput="guncelleSihirbazVeMotor()" step="0.1" type="number" value="0.0"/>
+<input class="w-full bg-slate-50 border border-slate-200 rounded-lg p-3 focus:outline-none focus:border-blue-500 font-bold text-center" id="mahalAlani" oninput="guncelleSihirbazVeMotor()" step="0.1" type="number" value="0.0" min="0.1" max="500"/>
 </div>
 <div>
 <label class="block text-xs font-bold uppercase text-slate-500 mb-2">Planta y tipo de cubierta</label>
@@ -539,7 +539,7 @@ if (new URLSearchParams(location.search).get('embed') === 'clima') {
 </div>
 <div>
 <label class="block text-xs font-bold uppercase text-slate-500 mb-2">Altura del recinto (m)</label>
-<input class="w-full bg-slate-50 border border-slate-200 rounded-lg p-3 focus:outline-none font-bold" id="katYuksekligi" min="1.0" oninput="guncelleSihirbazVeMotor()" step="0.1" type="number" value="2.8"/>
+<input class="w-full bg-slate-50 border border-slate-200 rounded-lg p-3 focus:outline-none font-bold" id="katYuksekligi" min="1" oninput="guncelleSihirbazVeMotor()" step="0.1" type="number" value="2.8" max="10"/>
 </div>
 <div>
 <label class="block text-xs font-bold uppercase text-slate-500 mb-2">Ventana</label>
@@ -729,7 +729,7 @@ if (new URLSearchParams(location.search).get('embed') === 'clima') {
 <label class="block text-xs font-bold uppercase text-slate-500 mb-2">Tipo de inmueble</label>
 <select class="w-full bg-slate-50 border border-slate-200 rounded-lg p-3 focus:outline-none focus:border-orange-500" id="yapiTipi" onchange="yapiTipiDegisti()">
 <option value="daire">Piso</option>
-<option value="mustakil">Vivienda unifamiliar (estimación general)</option>
+<option value="mustakil">Vivienda unifamiliar de una planta (cubierta plana)</option>
 <option value="villa_teras">Chalet con cubierta plana</option>
 <option value="villa_egimli">Chalet con cubierta inclinada</option>
 <option value="dubleks">Dúplex</option>
@@ -784,11 +784,11 @@ if (new URLSearchParams(location.search).get('embed') === 'clima') {
 <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
 <div>
 <label class="block text-xs font-bold uppercase text-slate-500 mb-2" id="lblNetAlanBaslik">Superficie útil (m²)</label>
-<input class="w-full bg-slate-50 border border-slate-200 rounded-lg p-3 focus:outline-none focus:border-orange-500 font-bold" id="netAlanIsitma" min="0.0" step="0.1" type="number" value="0.0"/>
+<input class="w-full bg-slate-50 border border-slate-200 rounded-lg p-3 focus:outline-none focus:border-orange-500 font-bold" id="netAlanIsitma" min="0.1" step="0.1" type="number" value="0.0" max="1000"/>
 </div>
 <div>
 <label class="block text-xs font-bold uppercase text-slate-500 mb-2">Altura del recinto (m)</label>
-<input class="w-full bg-slate-50 border border-slate-200 rounded-lg p-3 focus:outline-none font-bold" id="tavanIsitma" min="1" step="0.1" type="number" value="2.8"/>
+<input class="w-full bg-slate-50 border border-slate-200 rounded-lg p-3 focus:outline-none font-bold" id="tavanIsitma" min="1" step="0.1" type="number" value="2.8" max="10"/>
 </div>
 <div>
 <label class="block text-xs font-bold uppercase text-slate-500 mb-2" id="lblKisiBaslik">Número de residentes / trabajadores</label>
@@ -1446,24 +1446,56 @@ if (new URLSearchParams(location.search).get('embed') === 'clima') {
             if(ikinci.value===ana)ikinci.value='Ninguna';
             for(const o of ikinci.options)o.disabled=o.value!=='Ninguna'&&o.value===ana;
         }
+        // Keep validation in the engine: these calculators also run from type=button and iframe calls.
+        function numeroCalculadora(id, min, max, entero = false, opcional = false) {
+            const el = document.getElementById(id), raw = el.value.trim();
+            if (opcional && raw === '') return null;
+            const value = raw === '' ? NaN : Number(raw.replace(',', '.'));
+            const valid = Number.isFinite(value) && value >= min && value <= max && (!entero || Number.isInteger(value));
+            el.setAttribute('aria-invalid', String(!valid));
+            if (!valid) {
+                const label = el.labels?.[0]?.textContent.trim().split('\n')[0] || 'Este dato';
+                throw new Error(`${label}: introduce ${entero ? 'un número entero' : 'un número'} entre ${min} y ${max}.`);
+            }
+            return value;
+        }
+        function opcionCalculadora(id) {
+            const el=document.getElementById(id), option=el.options[el.selectedIndex];
+            if(!option || option.disabled || !el.value)throw new Error('Selecciona una opción válida.');
+            return el.value;
+        }
+        function limpiarErrorCalculadora(mod, mensaje) {
+            window.sonPratikSogutma=null; window.sonDetaySogutma=null; window.sonIsitma=null;
+            publicarResultadoGuia(null);
+            for(const id of ['pratikYukOzeti','detayYukOzeti','isitmaHesapOzeti','pratikCamAlaniBilgi'])document.getElementById(id).innerText='';
+            document.getElementById('lblWatt').innerText='—';
+            document.getElementById('lblBTU').innerText='—';
+            document.getElementById('lblOnerilenSegment').innerText=mensaje;
+            document.getElementById('boylerRaporu').classList.add('hidden');
+            document.getElementById('divTrifazeNotu').classList.add('hidden');
+            document.getElementById('printBTUDeger').innerText='—';
+            document.getElementById('printKlimaOneri').innerText=mensaje;
+            renderVarsayilanPazaryeri(mod==='isitma'?'isitma':'klima');
+        }
         function pratikGeometriOlustur({alan, en, yukseklik, cephe, yon1, yon2, pencereYon, camOrani, camAlani, en2, icDuvar}) {
             if (![alan,en,yukseklik].every(Number.isFinite) || alan <= 0 || en <= 0 || yukseklik < 1) throw new Error("Introduzca una superficie y dimensiones de fachada válidas.");
             if (en2 !== null && en2 !== undefined && en2 <= 0) throw new Error("La anchura de la segunda fachada debe ser positiva.");
             if (icDuvar !== null && icDuvar !== undefined && icDuvar < 0) throw new Error("La longitud de medianeras no puede ser negativa.");
             const ikinciYonSecilmedi=cephe===2&&(!yon2||yon2==='Ninguna');
             const istenenCephe=cephe;
-            if(ikinciYonSecilmedi){cephe=1;en2=null;}
+            if(ikinciYonSecilmedi)throw new Error('Selecciona la orientación de la segunda fachada o elige una sola fachada.');
             const derinlik = alan / en;
             const ikinci = cephe === 2 ? (en2 ?? derinlik) : 0;
             if (cephe === 2 && yon1 === yon2) throw new Error("La segunda fachada debe tener otra orientación.");
             const brut = {[yon1]: en * yukseklik};
             if (cephe === 2) brut[yon2] = ikinci * yukseklik;
-            if (!(pencereYon in brut)) throw new Error("La orientación de las ventanas debe corresponder a una fachada exterior.");
             const toplamBrut = Object.values(brut).reduce((a,b)=>a+b,0);
             const cam = camAlani ?? toplamBrut * camOrani;
+            if (cam > 0 && !(pencereYon in brut)) throw new Error("La orientación de las ventanas debe corresponder a una fachada exterior.");
             if (cam < 0 || cam > toplamBrut) throw new Error("La superficie de ventanas no puede superar el área de las fachadas.");
             const pAlanlari = {}, dNetAlanlari = {};
             if (cephe === 1) pAlanlari[yon1] = cam;
+            else if(cam===0) {pAlanlari[yon1]=0;pAlanlari[yon2]=0;}
             else {
                 const diger = pencereYon === yon1 ? yon2 : yon1;
                 const ilkPay = Math.min(brut[pencereYon], Math.max(cam * 2 / 3, cam - brut[diger]));
@@ -1473,12 +1505,10 @@ if (new URLSearchParams(location.search).get('embed') === 'clima') {
             return {pAlanlari,dNetAlanlari,enIc:icDuvar ?? (cephe === 2 ? en + derinlik : en + 2 * derinlik),cam,toplamBrut,ikinci,ikinciYonSecilmedi,istenenCephe,hesaplananCephe:cephe};
         }
         function pratikIkinciDuvarDuzelt() {
-            const input=document.getElementById('pratikIkinciDuvar');
-            if(input.value.trim()!=='' && parseTrFloat(input.value)<=0) input.value='';
+            // Preserve invalid entries so calculation can report them instead of silently estimating.
         }
         function pratikCamAlaniDuzelt() {
-            const input=document.getElementById('pratikCamAlani');
-            if(input.value.trim()!=='' && parseTrFloat(input.value)<=0) input.value='';
+            // Empty means estimate; zero means no glazing. Negative values must be rejected.
         }
         function pozitifYatayYukler(r) {
             return [['Cubierta',r.qCati],['Techo superior',r.qUstDoseme],['Forjado inferior',r.qAltDoseme]].filter(([,w])=>w>0);
@@ -1492,11 +1522,11 @@ if (new URLSearchParams(location.search).get('embed') === 'clima') {
             pratikIkinciDuvarDuzelt();
             document.getElementById("pratikCamAlaniBilgi").innerText = "";
             const val = id => document.getElementById(id).value;
-            const num = id => parseTrFloat(val(id));
-            const optional = id => val(id).trim() === "" ? null : num(id);
-            const alan = num("pratikAlan"), en = num("pratikDuvarOlcusu"), yukseklik = num("pratikYukseklik");
+            const num = id => numeroCalculadora(id, id==='pratikKisi'?1:0, id==='pratikKisi'?50:1000, id==='pratikKisi');
+            const optional = id => numeroCalculadora(id,id==='pratikIkinciDuvar'?0.1:0,1000,false,true);
             try {
-                if (alan <= 0 || en <= 0 || yukseklik < 1) throw new Error("Introduzca una superficie, anchura y altura válidas.");
+                const alan=numeroCalculadora('pratikAlan',0.1,500), en=numeroCalculadora('pratikDuvarOlcusu',0.1,100), yukseklik=numeroCalculadora('pratikYukseklik',1,10);
+                for(const id of ['pratikSehir','pratikYalitim','pratikYon','pratikPencereYon','pratikCephe','pratikIkinciYon','pratikCamOrani','pratikCamTipi','pratikKatKonum','pratikFonksiyon','pratikEkCihaz','pratikDolap'])opcionCalculadora(id);
                 const g = pratikGeometriOlustur({alan,en,yukseklik,cephe:Number(val("pratikCephe")),yon1:val("pratikYon"),yon2:val("pratikIkinciYon"),pencereYon:val("pratikPencereYon"),camOrani:Number(val("pratikCamOrani")),camAlani:optional("pratikCamAlani"),en2:Number(val("pratikCephe")) === 2&&val("pratikIkinciYon")!=="Ninguna" ? optional("pratikIkinciDuvar") : null,icDuvar:optional("pratikIcDuvar")});
                 const mahalFonks = ({Vivienda:"Vivienda",Oficina:"Oficina",Comercio:"Comercio"})[val("pratikFonksiyon")];
                 const ek = val("pratikEkCihaz");
@@ -1510,16 +1540,9 @@ if (new URLSearchParams(location.search).get('embed') === 'clima') {
                 document.getElementById("lblBTU").innerText = formatoPotenciaFrio(btu, sonuc.toplamWatt);
                 document.getElementById("lblOnerilenSegment").innerText = baslik;
                 document.getElementById("pratikYukOzeti").innerText = `${val("pratikCamAlani").trim() === "" ? "Superficie estimada de ventanas" : "Superficie de ventanas"}: ${g.cam.toFixed(2)} m² / fachadas brutas: ${g.toplamBrut.toFixed(2)} m² • Carga de fachadas: ${Math.round(sonuc.qDuvarIle)} W • Medianeras: ${g.enIc.toFixed(2)} m • Iluminación: ${Math.round(sonuc.qAydinlatma)} W • Equipos: ${Math.round(sonuc.qCihazToplam)} W • Aire exterior: ${sonuc.tazeHavaDebisi.toFixed(1)} m³/h${yatayYukMetni(sonuc)} • Temperatura exterior: ${sonuc.tDisPik} °C • Recinto vecino ΔT equivalente: ${sonuc.deltaTKomsu.toFixed(2)} K • Sensible: ${Math.round(sonuc.qDuyulur)} W • Latente: ${Math.round(sonuc.qGizli)} W • Se ha aplicado un margen de seguridad del 5 %` + (mahalFonks === "Comercio" ? ` • Infiltración por puertas: ${sonuc.infiltrasyonDebisi.toFixed(1)} m³/h • Frigorífico industrial: ${Math.round(sonuc.qDolap)} W` : "");
-                if(g.ikinciYonSecilmedi)document.getElementById('pratikYukOzeti').innerText+=' • Sin orientación de la segunda fachada: solo se calcula la principal.';
                 renderPazaryerleri(baslik,'klima',klimaOneriModeli(btu,mahalFonks));
             } catch(e) {
-                window.sonPratikSogutma = null;
-                publicarResultadoGuia(null);
-                document.getElementById("lblWatt").innerText = "0";
-                document.getElementById("lblBTU").innerText = "0";
-                document.getElementById("lblOnerilenSegment").innerText = e.message;
-                document.getElementById("pratikYukOzeti").innerText = "";
-            document.getElementById("pratikCamAlaniBilgi").innerText = "";
+                limpiarErrorCalculadora('pratik',e.message);
             }
         }
 
@@ -1693,13 +1716,15 @@ function yapiTipiDegisti() {
             return {kapasite:capacidad,etiket:`${capacidad?'':'Al menos '}${unidad} — ${nombre}${capacidad?' (clase orientativa)':' · selección mediante proyecto'}`};
         }
         function hesaplaIsitma() {
+          try {
+            for(const id of ['yalitimIsitma','sehirIsitma','isiticiCihazTuru','sicakSuVarmi','yapiTipi','cepheSayisi','katKonumIsitma'])opcionCalculadora(id);
             const yalitim = document.getElementById("yalitimIsitma").value;
             const sehirSecimi=document.getElementById("sehirIsitma");
             const sehirOption=sehirSecimi.options[sehirSecimi.selectedIndex];
             const bolge = parseInt(sehirOption.dataset.bolge || sehirSecimi.value) || 2;
-            const netAlan = parseFloat(document.getElementById("netAlanIsitma").value) || 0;
-            const tavanYukseklik = parseFloat(document.getElementById("tavanIsitma").value) || 2.8;
-            const kisiSayisi = parseInt(document.getElementById("kisiIsitma").value) || 1;
+            const netAlan = numeroCalculadora('netAlanIsitma',0.1,1000);
+            const tavanYukseklik = numeroCalculadora('tavanIsitma',1,10);
+            const kisiSayisi = numeroCalculadora('kisiIsitma',1,12,true);
             const isiticiTuru = document.getElementById("isiticiCihazTuru").value;
             const sicakSuVarmi = document.getElementById("sicakSuVarmi").value;
             const yapiTuru = document.getElementById("yapiTipi").value;
@@ -1728,25 +1753,21 @@ function yapiTipiDegisti() {
                 cepheFaktoru = 1.18; 
             }
 
+            // Base covers vertical envelope and air exchange for an intermediate floor;
+            // horizontal exposure is added separately once, below.
             let toplamWatt=netAlan*katsayi*(tavanYukseklik/2.8)*iklimCarpan*cepheFaktoru;
             const tabanYuk=toplamWatt;
             const cokKatli=['dubleks','villa_teras','villa_egimli'].includes(yapiTuru);
             let kat=document.getElementById('katKonumIsitma').value;
-            if(yapiTuru==='villa_teras')kat='Última planta - Cubierta plana';
+            if(['villa_teras','mustakil'].includes(yapiTuru))kat='Última planta - Cubierta plana';
             if(yapiTuru==='villa_egimli')kat='Última planta - Cubierta inclinada';
-            const ustAlan=parseFloat(document.getElementById('alanBirinciKat').value)||0;
-            const zeminAlan=parseFloat(document.getElementById('alanZeminKat').value)||0;
-            if(yapiTuru==='dubleks'&&ustAlan<=0) {
-                window.sonIsitma=null;
-                document.getElementById('lblWatt').innerText='—';
-                document.getElementById('lblBTU').innerText='—';
-                document.getElementById('isitmaHesapOzeti').innerText='Introduce la superficie de la planta superior del dúplex para calcular su cubierta.';
-                document.getElementById('lblOnerilenSegment').innerText='Falta la superficie de la planta superior.';
-                renderVarsayilanPazaryeri('isitma');return;
-            }
+            const ustAlan=cokKatli?numeroCalculadora('alanBirinciKat',0,1000):0;
+            const zeminAlan=cokKatli?numeroCalculadora('alanZeminKat',0,1000):yapiTuru==='mustakil'?netAlan:0;
+            if(cokKatli&&(zeminAlan<=0||Math.abs(zeminAlan+ustAlan-netAlan)>0.01))throw new Error('Comprueba las superficies de ambas plantas y su suma.');
+            if(yapiTuru==='dubleks'&&ustAlan<=0)throw new Error('Introduce la superficie de la planta superior del dúplex.');
             const catiAlani=yapiTuru==='dubleks'?ustAlan:cokKatli?(ustAlan>0?ustAlan:zeminAlan):netAlan;
             const hamDisT=sehirOption.dataset.kisDis;
-            const katKaybi=isitmaKatKaybi(catiAlani,kat,hamDisT===undefined?NaN:Number(hamDisT),yapiTuru,sehirSecimi.value,yalitim);
+            const katKaybi=isitmaKatKaybi(catiAlani,kat,datosCiudad(sehirSecimi.value).winter,yapiTuru,sehirSecimi.value,yalitim);
             if(!katKaybi) {
                 window.sonIsitma=null;
                 document.getElementById('lblWatt').innerText='—';
@@ -1755,7 +1776,7 @@ function yapiTipiDegisti() {
                 document.getElementById('lblOnerilenSegment').innerText='Seleccione una localidad para calcular las pérdidas del forjado o cubierta.';
                 return;
             }
-            const villaZeminKaybi=['villa_teras','villa_egimli'].includes(yapiTuru)
+            const villaZeminKaybi=['villa_teras','villa_egimli','mustakil'].includes(yapiTuru)
                 ? isitmaKatKaybi(zeminAlan,'Planta baja',Number(hamDisT),yapiTuru,sehirSecimi.value,yalitim) : null;
             if(villaZeminKaybi) {
                 katKaybi.qZeminDoseme=villaZeminKaybi.qZeminDoseme;
@@ -1774,11 +1795,11 @@ function yapiTipiDegisti() {
             }
 
             window.sonIsitma={catiAlani,zeminAlan,villaZeminKaybi,kat,cokKatli,tabanYuk,qAcikDoseme,qZeminDoseme,qTerasCati,qEgimliTavan,katKaybi,mahalIsitmaW:toplamWatt,sicakSuEkW:kwGucu*1000-toplamWatt,toplamKw:kwGucu};
-            document.getElementById('isitmaHesapOzeti').innerText=`Base orientativa ${katsayi} W/m², corregida por clima y exposición: ${Math.round(tabanYuk)} W`+(qAcikDoseme>0?` • Forjado sobre espacio abierto: ${Math.round(qAcikDoseme)} W`:'')
+            document.getElementById('isitmaHesapOzeti').innerText=`Base de fachadas y aire exterior ${katsayi} W/m², corregida por clima y exposición: ${Math.round(tabanYuk)} W`+(qAcikDoseme>0?` • Forjado sobre espacio abierto: ${Math.round(qAcikDoseme)} W`:'')
                 +(qZeminDoseme>0?` • Suelo en contacto con terreno: ${Math.round(qZeminDoseme)} W (terreno ${katKaybi.toprakT.toFixed(1)} °C${villaZeminKaybi?`, alan ${zeminAlan.toFixed(1)} m², ΔT ${villaZeminKaybi.deltaT.toFixed(1)} K`:""})`:'')
                 +(qTerasCati>0?` • Cubierta plana: ${Math.round(qTerasCati)} W`:'')
                 +(qEgimliTavan>0?` • Pérdida hacia cámara de cubierta no climatizada: ${Math.round(qEgimliTavan)} W (cámara de cubierta ${katKaybi.catiArasiT.toFixed(1)} °C)`:'')
-                +(cokKatli&&katKaybi.toplam>0?` • Superficie bajo cubierta: ${catiAlani.toFixed(1)} m²`:'')+(katKaybi.toplam>0?` • U: 2,40 W/m²K • ${villaZeminKaybi?"Cubierta ΔT":"ΔT"}: ${katKaybi.deltaT.toFixed(1)} K`:'')+` • Carga de calefacción: ${Math.round(toplamWatt)} W`+(kwGucu*1000>toplamWatt?` • Reserva orientativa para ACS: ${(kwGucu-toplamWatt/1000).toFixed(1)} kW`:'');
+                +(cokKatli&&katKaybi.toplam>0?` • Superficie bajo cubierta: ${catiAlani.toFixed(1)} m²`:'')+(katKaybi.toplam>0?` • U del elemento: ${katKaybi.u.toFixed(2)} W/m²K${villaZeminKaybi?`, U de terreno: ${villaZeminKaybi.u.toFixed(2)} W/m²K`:''} • ${villaZeminKaybi?"Cubierta ΔT":"ΔT"}: ${katKaybi.deltaT.toFixed(1)} K`:'')+` • Carga de calefacción: ${Math.round(toplamWatt)} W`+(kwGucu*1000>toplamWatt?` • Reserva orientativa para ACS: ${(kwGucu-toplamWatt/1000).toFixed(1)} kW`:'');
             const kcalGucu = kwGucu * (3600000/4186.8);
 
             document.getElementById("lblWatt").innerText = kwGucu.toFixed(1);
@@ -1811,6 +1832,8 @@ function yapiTipiDegisti() {
             document.getElementById("lblOnerilenSegment").innerText = sistemEtiket;
             document.getElementById("lblBoylerHacmi").innerHTML = `<i class="fa-solid fa-faucet-drip mr-1 text-emerald-400"></i> ${boylerHacmiMetin}`;
             renderPazaryerleri(sistemEtiket, 'isitma');
+            if(isiticiTuru==='yogusmali')document.getElementById('isitmaHesapOzeti').innerText+=' • La clase de caldera combinada parte de 24 kW: comprueba el caudal de ACS y la potencia mínima modulante; no son la carga de calefacción.';
+          } catch(e) {limpiarErrorCalculadora('isitma',e.message);}
         }
 
         function hesapAracinaGit(mod) {
@@ -1921,8 +1944,8 @@ function yapiTipiDegisti() {
 
             ['p1', 'p2', 'p3', 'p4', 'dk'].forEach(id => {
                 let yon = document.getElementById(id + '_yon').value;
-                let en = parseTrFloat(document.getElementById(id + '_en').value);
-                let boy = parseTrFloat(document.getElementById(id + '_boy').value);
+                let en = yon==='Ninguna'?0:numeroCalculadora(id+'_en',0.01,100);
+                let boy = yon==='Ninguna'?0:numeroCalculadora(id+'_boy',0.01,yukseklik);
                 let alan = en * boy;
                 document.getElementById(id + '_alan_lbl').innerText = alan.toFixed(2) + " m²";
                 if (yon !== "Ninguna") {
@@ -1933,7 +1956,7 @@ function yapiTipiDegisti() {
             const kalanCam={...pAlanlari};
             ['1','2','3','4'].forEach(id=>{
                 const yon=document.getElementById(`dd_${id}_yon`).value;
-                const en=parseTrFloat(document.getElementById(`dd_${id}_en`).value);
+                const en=yon==='Ninguna'?0:numeroCalculadora(`dd_${id}_en`,0.1,100);
                 let net=0;
                 if(yon!=='Ninguna'&&en>0) {
                     const brut=en*katY,dusulen=Math.min(brut,kalanCam[yon]||0);
@@ -2035,21 +2058,31 @@ function catiSogutmaYuku(alan,yalitim,konum,deltaT,ayarlar={}) {
         konum==='Última planta - Cubierta inclinada'?b*sol.roofDelta:0;
     return {uCati,cltdEtkin,qTavanDoseme:alan*uCati*cltdEtkin};
 }
+// CTE DB HE: Annex E for good insulation, HE1 limits for the middle profile.
+// Old-building values and ground-temperature proxy remain explicit sizing assumptions.
+function transmitanciasHorizontales(sehir,yalitim) {
+    const z=datosCiudad(sehir).zone[0];
+    const good={α:[.50,.56,.80],A:[.44,.50,.80],B:[.33,.38,.69],C:[.23,.29,.48],D:[.22,.27,.48],E:[.19,.23,.48]};
+    const middle={α:[.55,.80,.90],A:[.50,.70,.80],B:[.44,.56,.75],C:[.40,.49,.70],D:[.35,.41,.65],E:[.33,.37,.59]};
+    const [uCubierta,uExterior,uTerreno]=yalitim==='zayif'?[1.80,1.60,1.50]:(yalitim==='cok_iyi'?good:middle)[z];
+    return {uCubierta,uExterior,uTerreno};
+}
 function isitmaKatKaybi(alan,kat,disT,yapi,sehir,yalitim='standart') {
-    const r={qAcikDoseme:0,qZeminDoseme:0,qTerasCati:0,qEgimliTavan:0,toplam:0,u:2.40,
-        icT:INTERIOR_INVIERNO,disT,toprakT:null,catiArasiT:null,deltaT:0,b:null};
-    if(!['daire','ofis','dubleks','villa_teras','villa_egimli'].includes(yapi)) return r;
-    if(!Number.isFinite(disT)) return null;
+    const u=transmitanciasHorizontales(sehir,yalitim);
+    const r={qAcikDoseme:0,qZeminDoseme:0,qTerasCati:0,qEgimliTavan:0,toplam:0,
+        ...u,u:0,icT:INTERIOR_INVIERNO,disT,toprakT:null,catiArasiT:null,deltaT:0,b:null};
+    if(!['daire','ofis','dubleks','villa_teras','villa_egimli','mustakil'].includes(yapi))return r;
+    if(!Number.isFinite(disT)||!Number.isFinite(alan)||alan<0)return null;
     if(kat==='Planta baja') {
-        // Proxy explícito de terreno sin sótano: media anual de aire, limitada 5–18 °C.
-        // NO es UNE EN ISO 13370: faltan perímetro, profundidad y resistencia del terreno.
-        r.toprakT=Math.max(5,Math.min(18,datosCiudad(sehir).annualMean));
+        // Ground proxy, NOT UNE-EN ISO 13370: geometry and soil resistance are unknown.
+        r.u=u.uTerreno;r.toprakT=Math.max(5,Math.min(18,datosCiudad(sehir).annualMean));
         r.deltaT=Math.max(0,r.icT-r.toprakT);r.qZeminDoseme=alan*r.u*r.deltaT;
     } else if(kat==='Última planta - Cubierta inclinada') {
-        r.b=yalitim==='zayif'?.83:.79;
-        r.deltaT=r.b*Math.max(0,r.icT-disT);
-        r.catiArasiT=r.icT-r.deltaT;r.qEgimliTavan=alan*r.u*r.deltaT;
+        r.u=u.uCubierta;r.b=yalitim==='zayif'?.83:.79;
+        r.deltaT=r.b*Math.max(0,r.icT-disT);r.catiArasiT=r.icT-r.deltaT;
+        r.qEgimliTavan=alan*r.u*r.deltaT;
     } else if(kat==='Primera planta - Abierta debajo'||kat==='Última planta - Cubierta plana') {
+        r.u=kat==='Primera planta - Abierta debajo'?u.uExterior:u.uCubierta;
         r.deltaT=Math.max(0,r.icT-disT);
         if(kat==='Primera planta - Abierta debajo')r.qAcikDoseme=alan*r.u*r.deltaT;
         else r.qTerasCati=alan*r.u*r.deltaT;
@@ -2184,7 +2217,7 @@ function isitmaKatKaybi(alan,kat,disT,yapi,sehir,yalitim='standart') {
             let qCamIle = toplamCamAlani * uCam * deltaT;
             
             const {uCati, cltdEtkin, qTavanDoseme:qCati} = catiSogutmaYuku(alan, yalitim, katKonum, deltaT, {...ayarlar,sehir});
-            const uDoseme = Number(ayarlar.uDoseme ?? 2.40);
+            const uDoseme = Number(ayarlar.uDoseme ?? transmitanciasHorizontales(sehir,yalitim).uExterior);
             if (!Number.isFinite(uDoseme) || uDoseme <= 0) throw new Error('Transmitancia del forjado no válida.');
             const qUstDoseme = 0;
             const qAltDoseme = katKonum === 'Primera planta - Abierta debajo' ? alan*uDoseme*deltaT
@@ -2241,7 +2274,8 @@ function isitmaKatKaybi(alan,kat,disT,yapi,sehir,yalitim='standart') {
 
         function hesaplaTS825() {
             try {
-            let alan = parseTrFloat(document.getElementById("mahalAlani").value);
+            for(const id of ['sehir','yalitim','mahalFonksiyon','katKonum','camTipi'])opcionCalculadora(id);
+            let alan = numeroCalculadora('mahalAlani',0.1,500);
 
             if (alan <= 0) {
                 window.sonDetaySogutma=null;
@@ -2261,24 +2295,24 @@ function isitmaKatKaybi(alan,kat,disT,yapi,sehir,yalitim='standart') {
             const katKonum = document.getElementById("katKonum").value;
             const camTipi = document.getElementById("camTipi").value;
             
-            const yukseklik = parseFloat(document.getElementById("katYuksekligi").value) || 2.8;
-            const insan = parseInt(document.getElementById("insanSayisi").value) || 0;
+            const yukseklik = numeroCalculadora('katYuksekligi',1,10);
+            const insan = numeroCalculadora('insanSayisi',0,50,true);
             const hacim = alan * yukseklik;
 
-            const enIc = parseTrFloat(document.getElementById("en_Ic").value);
+            const enIc = numeroCalculadora('en_Ic',0,1000);
 
             let pAlanlari = { Norte: 0, Noreste: 0, Este: 0, Sureste: 0, Sur: 0, Suroeste: 0, Oeste: 0, Noroeste: 0 };
             ['p1', 'p2', 'p3', 'p4', 'dk'].forEach(id => {
                 let yon = document.getElementById(id + '_yon').value;
-                let en = parseTrFloat(document.getElementById(id + '_en').value);
-                let boy = parseTrFloat(document.getElementById(id + '_boy').value);
+                let en = yon==='Ninguna'?0:numeroCalculadora(id+'_en',0.01,100);
+                let boy = yon==='Ninguna'?0:numeroCalculadora(id+'_boy',0.01,yukseklik);
                 if (yon !== "Ninguna") pAlanlari[yon] = (pAlanlari[yon] || 0) + (en * boy);
             });
 
             let dNetAlanlari = { Norte:0,Noreste:0,Este:0,Sureste:0,Sur:0,Suroeste:0,Oeste:0,Noroeste:0 };
             for(const id of ['1','2','3','4']) {
                 const yon=document.getElementById(`dd_${id}_yon`).value;
-                const en=parseTrFloat(document.getElementById(`dd_${id}_en`).value);
+                const en=yon==='Ninguna'?0:numeroCalculadora(`dd_${id}_en`,0.1,100);
                 if(yon!=='Ninguna'&&en>0)dNetAlanlari[yon]+=en*yukseklik;
             }
             for(const yon of Object.keys(dNetAlanlari)) {
@@ -2321,15 +2355,7 @@ function isitmaKatKaybi(alan,kat,disT,yapi,sehir,yalitim='standart') {
             if (document.getElementById("printBTUDeger")) document.getElementById("printBTUDeger").innerText = `${toplamBTU.toLocaleString('es-ES')} BTU/h`;
             if (document.getElementById("printKlimaOneri")) document.getElementById("printKlimaOneri").innerText = baslik;
             } catch(e) {
-                window.sonDetaySogutma=null;
-                document.getElementById('otomatikYukSatiri').innerText=e.message;
-                document.getElementById('detayYukOzeti').innerText='';
-                document.getElementById('lblWatt').innerText='—';
-                document.getElementById('lblBTU').innerText='—';
-                document.getElementById('lblOnerilenSegment').innerText=e.message;
-                document.getElementById('printBTUDeger').innerText='—';
-                document.getElementById('printKlimaOneri').innerText=e.message;
-                renderVarsayilanPazaryeri('klima');
+                limpiarErrorCalculadora('klima',e.message);
             }
         }
 
@@ -2355,7 +2381,7 @@ function isitmaKatKaybi(alan,kat,disT,yapi,sehir,yalitim='standart') {
                 const values = {
                     pratikSehir: 'Valencia', pratikAlan: '30', pratikDuvarOlcusu: '6',
                     pratikYukseklik: '2.8', pratikYalitim: 'standart', pratikKisi: '3',
-                    pratikYon: 'Sur', pratikPencereYon: 'Sur', pratikCephe: '2',
+                    pratikYon: 'Sur', pratikPencereYon: 'Sur', pratikCephe: '1',
                     pratikIkinciYon: 'Ninguna', pratikCamOrani: '0.60',
                     pratikCamTipi: 'PVC - Doble vidrio', pratikKatKonum: 'Planta intermedia',
                     pratikFonksiyon: 'Vivienda',
